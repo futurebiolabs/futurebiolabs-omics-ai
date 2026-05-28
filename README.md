@@ -1,120 +1,81 @@
-# FutureBioLabs — Omics AI Platform
+# FutureBioLabs - Omics AI Platform
 
 > **AI-powered platform for automated single-cell RNA-seq, multi-omics analysis, and biological interpretation.**
 > Built for research labs, biotech teams, and translational programs.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-MVP%20in%20Development-yellow)](#roadmap)
+[![Status](https://img.shields.io/badge/Status-Planning-orange.svg)](#roadmap)
 [![Website](https://img.shields.io/badge/Website-futurebiolabs.tech-teal)](https://futurebiolabs.tech)
 
 ---
 
 ## What is this?
 
-FutureBioLabs is building an AI platform that turns complex biomedical data — single-cell RNA-seq, microbiome, metabolomics, cohort tables — into clear, interpretable outputs for researchers, clinicians, and biotech teams.
+This repository is the public product and roadmap home for the FutureBioLabs Omics AI platform.
+It currently contains the platform overview, product direction, and release plans. Code modules will be published here as they become ready for external evaluation.
 
-Founded by **Dr. Suresh K**, a postdoctoral researcher at UCLA with hands-on expertise in:
-- Single-cell RNA sequencing (scRNA-seq) analysis using Python (Scanpy) and R (Seurat)
-- Gut microbiome and HIV biology
-- Multi-omics data integration
-- Computational workflow design for translational research
+FutureBioLabs is building an AI platform that turns complex biomedical data - single-cell RNA-seq, microbiome, metabolomics, and cohort tables - into clear, interpretable outputs for researchers, clinicians, and biotech teams.
 
----
+## What this repo is right now
 
-## Core Capabilities
+This is the **public-facing product repository** for FutureBioLabs. At this stage it serves as:
 
-| Module | Description | Status |
-|---|---|---|
-| **scRNA-seq Analyzer** | Upload expression matrix → QC → UMAP → Cell-type annotation → Marker genes | 🚧 In development |
-| **Multi-Omics Integration** | Combine transcriptomics + microbiome + metabolomics datasets | 🚧 In development |
-| **AI Biological Interpreter** | Gene list → Pathway enrichment → LLM-powered biological summary | 🚧 In development |
-| **Cohort & Clinical Data Organizer** | Structure patient data, follow-up records, and study outputs | 🚧 In development |
-| **Research Workflow Builder** | Convert repeated analysis tasks into reusable Python/R pipelines | 🔜 Planned |
+- The public roadmap and product direction doc
+- The long-term home for code, demos, and architecture
+- A place to track progress and collect early feedback
 
----
+No analysis code or demo apps are published here yet. They will be added as modules are ready for external use.
 
-## Tech Stack
+## Focus areas
 
-**Frontend**
-- Next.js 14, React, TypeScript, TailwindCSS
+We are focused on helping research labs and translational teams move faster from raw data to interpretable biological insight.
 
-**Backend**
-- Node.js, Supabase (auth + database), Drizzle ORM
+Planned product areas:
 
-**AI / ML**
-- Python, Scanpy, Seurat (R), scikit-learn
-- LangChain / LLM agents for biological interpretation
-- Hugging Face models for gene/pathway embeddings
+- **scRNA-seq analysis** - QC, dimensionality reduction, cell-type annotation, marker discovery
+- **Biological interpretation** - Gene lists to pathways to plain-language biological summaries
+- **Multi-omics integration** - Combining transcriptomics, microbiome, and metabolomics data
+- **Cohort and clinical data** - Structuring patient data and study outputs
+- **Reproducible workflows** - Converting repeated analysis tasks into reusable pipelines
 
-**Infrastructure**
-- GitHub Actions (CI/CD)
-- Deployed on futurebiolabs.tech
+## Who it is for
 
----
+- Academic and medical research labs
+- Translational research teams
+- Biotech and pharmaceutical data science groups
+- Founders and small teams needing omics analysis support
 
-## Repository Structure
+## Target tech stack
 
-```
-futurebiolabs-omics-ai/
-├── README.md
-├── frontend/          # Next.js web app
-├── backend/           # API server (Node.js + Supabase)
-├── ml/                # Python ML pipelines (scRNA-seq, omics)
-├── demo/              # Hugging Face Space demo app
-├── docs/              # Architecture and usage docs
-└── .github/           # CI/CD workflows
-```
+When modules are published, expect a stack built around:
 
----
-
-## 🚧 Current Status
-
-- MVP in active development (March 2026)
-- Demo coming via **Hugging Face Space** (AI Biomedical Assistant)
-- Backend integration with Supabase ongoing
-- Frontend dashboard: interactive charts, user auth, blog section complete
-- scRNA-seq analysis module: core pipeline complete, UI integration in progress
-
----
+- **Frontend:** Next.js, React, TypeScript, TailwindCSS
+- **Backend:** Node.js, Supabase, Drizzle ORM
+- **ML / AI:** Python, Scanpy, scikit-learn, LangChain, Hugging Face
+- **Infrastructure:** GitHub Actions for CI/CD
 
 ## Roadmap
 
-**Phase 1 — Founder-led services (Now)**
-- Omics analysis, cohort support, custom Python/R workflows for immediate research needs
+### What's public now
+- This README - product overview and direction
+- This repository - tracking platform development publicly
 
-**Phase 2 — Productized tools (Q2 2026)**
-- Public Hugging Face Space demo
-- Hosted scRNA-seq analysis dashboard
-- Automated QC and annotation pipelines
+### Planned for 2026
+- Initial public demo (Hugging Face Space or similar)
+- Example scRNA-seq workflows with sample data
+- Early code modules for QC and dimensionality reduction
+- Architecture documentation
 
-**Phase 3 — Scalable platform (Q3–Q4 2026)**
-- Multi-user platform with project management
-- API access for labs and CROs
-- Integration with cloud HPC (GCP, AWS)
+### Beyond 2026
+- Multi-user analysis workspace
+- API-based integrations
+- Cloud HPC integration for large-scale analyses
 
----
+## Links
 
-## Who We Serve
-
-- **University labs and PhD/postdoc researchers** — thesis, publication, and grant-linked analysis
-- **Biotech and CRO teams** — target review, biomarker evidence, translational summaries
-- **Medical colleges and translational programs** — cohort interpretation and patient-data review
-- **Health service teams** — intake, monitoring, and follow-up data organization
-
----
-
-## Contact
-
-- Website: [futurebiolabs.tech](https://futurebiolabs.tech)
-- Email: [contact@futurebiolabs.tech](mailto:contact@futurebiolabs.tech)
-- Founder: Dr. Suresh K — UCLA Postdoctoral Researcher, Computational Biology & Genomics
-
----
+- **Website:** [futurebiolabs.tech](https://futurebiolabs.tech/)
+- **Email:** [contact@futurebiolabs.tech](mailto:contact@futurebiolabs.tech)
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for details.
-
----
-
-*FutureBioLabs Private Limited · Los Angeles, CA · 2026*
+MIT - see [LICENSE](LICENSE) for details.
